@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+/private/
+/data/
+/artifacts/
+/runs/
+/working.md
+*.sqlite*
+*.safetensors
+*.onnx
+*.jsonl
+*.jsonl.*
+!examples/corpus.jsonl
+!examples/inputs.jsonl
+!examples/labels.jsonl
+!examples/reference.jsonl
+!examples/regressions.jsonl
+matches.json
+manifest.json
+*-report.json
