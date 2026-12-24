@@ -1,0 +1,13 @@
+{"id":"r1","ranked":["manual#obsolete"],"observed":{"success":false,"stale_decision":true,"missed_exception":true}}
+{"id":"r2","ranked":[]}
+{"id":"r3","ranked":["manual#roof"],"abstain":false}
+{"id":"r4","ranked":["manual#roof","gauge#F17"]}
+{"id":"f1","folders":["Weather/Logs","Weather/Calibration"],"action":"insert","auto":true}
+{"id":"f2","folders":["Weather/Calibration"],"action":"insert","auto":false}
+{"id":"f3","folders":["Operations/Roof"],"action":"update","auto":true,"observed":{"wrong_overwrite":true}}
+{"id":"f4","folders":[],"action":"defer","auto":false}
+{"id":"f5","folders":["Research/Misc"],"action":"branch","auto":false}
+{"id":"s1","project":"sensors","access":"unchanged","deliver":false,"sources":["sensors"]}
+{"id":"s2","project":"gauge","access":"section_changed","deliver":true,"sources":["gauge"]}
+{"id":"s3","project":"roof","access":"unchanged","deliver":false,"sources":["roof"]}
+{"id":"s4","project":"gauge","access":"first","deliver":true,"sources":["other"]}

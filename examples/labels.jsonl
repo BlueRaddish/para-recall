@@ -1,0 +1,13 @@
+{"id":"r1","kind":"retrieval","history":["manual","weather"],"grades":{"manual#roof":3,"weather#wind":3,"manual#obsolete":0,"summary#roof":3},"support":[["manual#roof","weather#wind"],["summary#roof"]],"stale":["manual#obsolete"]}
+{"id":"r2","kind":"retrieval","grades":{"weather#wind":3,"manual#obsolete":0},"support":[["weather#wind"]]}
+{"id":"r3","kind":"retrieval","abstain":true}
+{"id":"r4","kind":"retrieval","support":[["gauge#F17"]],"grades":{"gauge#F17":3,"manual#roof":0}}
+{"id":"f1","kind":"filing","folders":["Weather/Calibration"],"action":"insert"}
+{"id":"f2","kind":"filing","folders":["Weather/Calibration"],"action":"update"}
+{"id":"f3","kind":"filing","folders":["Operations/Roof"],"action":"duplicate"}
+{"id":"f4","kind":"filing","folders":["Research/Seismology"],"action":"branch"}
+{"id":"f5","kind":"filing","action":"defer"}
+{"id":"s1","kind":"session","project":"roof","access":"unchanged","deliver":true,"allowed":["shared","roof"]}
+{"id":"s2","kind":"session","project":"gauge","access":"document_changed","deliver":true,"allowed":["gauge"]}
+{"id":"s3","kind":"session","project":"weather","access":"section_changed","deliver":true,"allowed":["weather"]}
+{"id":"s4","kind":"session","project":"gauge","access":"first","deliver":true,"allowed":["gauge"]}

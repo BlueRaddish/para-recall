@@ -1,0 +1,5 @@
+{"id":"manual#roof","text":"Open the observatory roof only when dry and within the current wind limit."}
+{"id":"weather#wind","text":"Close the observatory roof at wind speeds of 20 km/h or above."}
+{"id":"manual#obsolete","text":"Retired procedure allowed opening at 30 km/h."}
+{"id":"summary#roof","text":"Open the observatory roof only in dry conditions below 20 km/h."}
+{"id":"gauge#F17","text":"Rain gauge error F17 requires clearing the intake screen."}

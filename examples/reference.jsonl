@@ -1,0 +1,13 @@
+{"id":"r1","ranked":["manual#roof","weather#wind"],"observed":{"success":true,"stale_decision":false}}
+{"id":"r2","ranked":["weather#wind"]}
+{"id":"r3","ranked":[],"abstain":true}
+{"id":"r4","ranked":["gauge#F17"]}
+{"id":"f1","folders":["Weather/Calibration"],"action":"insert","auto":true,"observed":{"verified_write":true,"links_ok":true}}
+{"id":"f2","folders":["Weather/Calibration"],"action":"update","auto":false}
+{"id":"f3","folders":["Operations/Roof"],"action":"duplicate","auto":true,"observed":{"duplicate_prevented":true}}
+{"id":"f4","folders":["Research/Seismology"],"action":"branch","auto":false}
+{"id":"f5","folders":[],"action":"defer","auto":false}
+{"id":"s1","project":"roof","access":"unchanged","deliver":true,"sources":["shared","roof"]}
+{"id":"s2","project":"gauge","access":"document_changed","deliver":true,"sources":["gauge"]}
+{"id":"s3","project":"weather","access":"section_changed","deliver":true,"sources":["weather"]}
+{"id":"s4","project":"gauge","access":"first","deliver":true,"sources":["gauge"]}
