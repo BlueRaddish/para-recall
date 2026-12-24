@@ -5,6 +5,15 @@ from recallbench.retrieval import score
 
 
 class Retrieval(unittest.TestCase):
+    def test_exact_budget_boundary_counts_all_passages(self):
+        c = dict(history=["a", "b"])
+        sizes = {"a#1": 2, "a#2": 4, "b": 1}
+        p = dict(ranked=list(sizes))
+        for limit, expected in [(1, 0), (2, .5), (6, .5), (7, 1), (8, 1)]:
+            self.assertEqual(score(c, p, sizes, limit)["overlap_budget"], expected)
+        with self.assertRaises(ValueError):
+            score(c, dict(ranked=["missing"]), sizes, 10)
+
     def test_file_overlap_is_distinct_from_section_quality(self):
         c = dict(history=["a", "b", "c"], support=[["a#1", "b", "c"], ["a#1", "d"]])
         p = dict(ranked=["a#1", "a#2", "b", "d"])

@@ -30,7 +30,7 @@ def read(path):
     return rows
 
 
-def evaluate(labels, predictions):
+def evaluate(labels, predictions, sizes=None, budget=None):
     if not labels or labels.keys() != predictions.keys():
         raise ValueError("Expected exactly one prediction for every label")
     buckets = defaultdict(list)
@@ -40,7 +40,10 @@ def evaluate(labels, predictions):
         result = predictions[key]
         try:
             kind = case["kind"]
-            values = SCORERS[kind](case, result)
+            if kind == "retrieval":
+                values = retrieval.score(case, result, sizes, budget)
+            else:
+                values = SCORERS[kind](case, result)
             values.update(observations.measurements(result.get("observed", {})))
             if "agent" in case:
                 agent = retrieval.identifiers([case["agent"]])[0]
